@@ -165,8 +165,6 @@ Action: Send an HTTP Request to SharePoint
 
 [Functions in expressions for Azure Logic Apps and Power Automate](https://docs.microsoft.com/en-gb/azure/logic-apps/workflow-definition-language-functions-reference)
 
-[How to provision a SharePoint list with ExecuteSiteScriptAction in Power Automate](https://www.youtube.com/watch?v=daJwaY-zdBw)
-
 [How to provision a SharePoint list with ExecuteSiteScriptAction in Power Automate](http://johnliu.net/blog/2020/6/how-to-provision-sharepoint-list-and-resources-with-only-standard-microsoft-flow-using-executesitescriptaction)
 
 ### How to extract the site script from a site
