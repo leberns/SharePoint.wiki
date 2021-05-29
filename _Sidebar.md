@@ -1,1 +1,0 @@
-[Site Scripts with Power Automate](./site-scripts-with-power-automate)
