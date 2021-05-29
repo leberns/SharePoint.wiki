@@ -1,1 +1,1 @@
-Welcome to the SharePoint wiki!
+Welcome to the SharePoint wiki
