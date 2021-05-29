@@ -84,7 +84,7 @@ More about how to create a site using the SharePoint REST API: [Manage modern Sh
 
 ### The Flow
 
-[Flow for Create Site](/leberns/SharePoint/wiki/site-scripts-with-power-automate/Power-Automate-CreateSite.png)
+[[Flow for Create Site|Power-Automate-CreateSite.png]]
 
 ## Power Automate Flow to Provision Site Artifacts with ExecuteSiteScriptAction
 
