@@ -1,1 +1,1 @@
-[Provisioning SharePoint Sites and Artifacts with Power Automate](./site-scripts-with-power-automate)
+[Site Scripts with Power Automate](./site-scripts-with-power-automate)
