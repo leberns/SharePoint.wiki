@@ -14,12 +14,11 @@ The title and URL of the site are set as per the title of the project list item.
 
 The Projects list with one project:
 
-![Project item](Site-Scripts-with-Power-Automate/Project-Item.png)
-[[Project-Item.png]]
+[[Project-Item.png|Project item]]
 
 The created project site:
 
-![Created site example](./Created-Site-Example.png)
+[[Created-Site-Example.png|Created Site Example]]
 
 ## Power Automate Flow to Create a Site
 
