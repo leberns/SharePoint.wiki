@@ -14,7 +14,7 @@ The title and URL of the site are set as per the title of the project list item.
 
 The Projects list with one project:
 
-![Project item](Project-Item.png)
+![Project item](Site-Scripts-with-Power-Automate/Project-Item.png)
 
 The created project site:
 
