@@ -158,7 +158,7 @@ Action: Send an HTTP Request to SharePoint
 
 ### The Flow
 
-[Flow for ExecuteSiteScriptAction](./Power-Automate-ExecuteSiteScriptAction.png)
+[[Flow for ExecuteSiteScriptAction|Power-Automate-ExecuteSiteScriptAction.png]]
 
 ## References
 [Site design / Site script JSON schema](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/site-design-json-schema)
