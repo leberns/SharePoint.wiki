@@ -14,11 +14,11 @@ The title and URL of the site are set as per the title of the project list item.
 
 The Projects list with one project:
 
-![Project item](./Project-Item.png)
+![Project item](./Site-Scripts-with-Power-Automate/Project-Item.png)
 
 The created project site:
 
-![Created site example](./Created-Site-Example.png)
+![Created site example](./Site-Scripts-with-Power-Automate/Created-Site-Example.png)
 
 ## Power Automate Flow to Create a Site
 
@@ -84,7 +84,7 @@ More about how to create a site using the SharePoint REST API: [Manage modern Sh
 
 ### The Flow
 
-[Flow for Create Site](./Power-Automate-CreateSite.png)
+[Flow for Create Site](./Site-Scripts-with-Power-Automate/Power-Automate-CreateSite.png)
 
 ## Power Automate Flow to Provision Site Artifacts with ExecuteSiteScriptAction
 
@@ -158,7 +158,7 @@ Action: Send an HTTP Request to SharePoint
 
 ### The Flow
 
-[Flow for ExecuteSiteScriptAction](./Power-Automate-ExecuteSiteScriptAction.png)
+[Flow for ExecuteSiteScriptAction](./Site-Scripts-with-Power-Automate/Power-Automate-ExecuteSiteScriptAction.png)
 
 ## References
 [Site design / Site script JSON schema](https://docs.microsoft.com/en-us/sharepoint/dev/declarative-customization/site-design-json-schema)
