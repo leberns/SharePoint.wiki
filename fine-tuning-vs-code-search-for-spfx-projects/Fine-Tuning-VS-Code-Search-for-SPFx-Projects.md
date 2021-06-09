@@ -24,7 +24,7 @@ Setting:
 ```
 
 Example before and after applying the setting:
-[[File-Exclusion-Example|File-Exclusion-Example.png]]
+[[File-Exclusion-Example.png|File exclusion example]]
 
 It is possible configure the settings manually in VS Code,
 go to `File > Preferences > Settings` and type `file.search`, look for `Search: Exclude`
