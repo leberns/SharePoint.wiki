@@ -5,7 +5,7 @@ How to exclude the folders of SPFx projects from VS Code search, this is useful 
 In your SPFx project:
 * open or create the `.vscode` folder, `settings.json` file
 * type "search.exclude", the current settings are auto completed.
-* add the lines, to exclude the folders: `temp`, `dist`, `lib`, as seen below
+* add the lines to exclude the folders: `temp`, `dist`, `lib`, as seen below
 
 Setting:
 ```JSON
@@ -18,7 +18,7 @@ Setting:
     "**/dist": true,
     "**/lib": true,
   },
-  ...
+  . . .
 }
 ```
 
