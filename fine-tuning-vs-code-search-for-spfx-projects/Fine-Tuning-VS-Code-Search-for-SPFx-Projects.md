@@ -10,6 +10,7 @@ In your SPFx project:
 Setting:
 ```JSON
 {
+
   "search.exclude": {
     "**/node_modules": true,
     "**/bower_components": true,
@@ -18,12 +19,12 @@ Setting:
     "**/dist": true,
     "**/lib": true,
   },
-  . . .
+
 }
 ```
 
 Example before and after applying the setting:
-[[File-Exclusion-Example.png|File exclusion example]]
+[[File-Exclusion-Example|File-Exclusion-Example.png]]
 
 It is possible configure the settings manually in VS Code,
 go to `File > Preferences > Settings` and type `file.search`, look for `Search: Exclude`
